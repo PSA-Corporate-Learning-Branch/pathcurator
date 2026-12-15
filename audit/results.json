@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796065634673,
+  "generatedAt": 1797298441773,
   "checkMethod": "github-action",
   "results": {
     "https://accessible.canada.ca/creating-accessibility-standards/can-asc-31-plain-language": {
@@ -10,8 +10,8 @@
       "redirectUrl": "https://accessible.canada.ca/standards-and-technical-guides/standards-and-technical-guides-database/can-asc-312025-plain-language",
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065629247,
-      "durationMs": 384
+      "checkedAt": 1797298437272,
+      "durationMs": 414
     },
     "https://api.gov.bc.ca/devportal/api-directory": {
       "available": 1,
@@ -20,8 +20,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065629354,
-      "durationMs": 1004
+      "checkedAt": 1797298437271,
+      "durationMs": 1165
     },
     "https://azure.microsoft.com/en-us/products/ai-services/ai-search": {
       "available": 1,
@@ -30,8 +30,8 @@
       "redirectUrl": "https://azure.microsoft.com/en-us/products/ai-foundry/iq",
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628712,
-      "durationMs": 953
+      "checkedAt": 1797298436106,
+      "durationMs": 619
     },
     "https://bcgov.github.io/common-service-showcase/services/ches.html": {
       "available": 1,
@@ -40,8 +40,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627434,
-      "durationMs": 263
+      "checkedAt": 1797298435255,
+      "durationMs": 127
     },
     "https://bcgov.github.io/sso-requests": {
       "available": 1,
@@ -50,8 +50,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627863,
-      "durationMs": 128
+      "checkedAt": 1797298435616,
+      "durationMs": 61
     },
     "https://byteofdev.com/posts/speed-up-font-loading": {
       "available": 1,
@@ -60,8 +60,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628350,
-      "durationMs": 431
+      "checkedAt": 1797298435918,
+      "durationMs": 242
     },
     "https://dev.to/rodrigoodhin/list-of-emojis-hex-codes-35ma": {
       "available": 1,
@@ -70,8 +70,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627540,
-      "durationMs": 165
+      "checkedAt": 1797298435343,
+      "durationMs": 92
     },
     "https://developer.gov.bc.ca/docs/default/component/bc-developer-guide/use-github-in-bcgov/bc-government-organizations-in-github": {
       "available": 1,
@@ -80,8 +80,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627399,
-      "durationMs": 232
+      "checkedAt": 1797298435433,
+      "durationMs": 309
     },
     "https://developer.gov.bc.ca/docs/default/component/chefs-techdocs/About": {
       "available": 1,
@@ -90,8 +90,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627919,
-      "durationMs": 220
+      "checkedAt": 1797298435967,
+      "durationMs": 234
     },
     "https://developer.mozilla.org/en-US/docs/Glossary/Semantics": {
       "available": 1,
@@ -100,8 +100,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627746,
-      "durationMs": 32
+      "checkedAt": 1797298435676,
+      "durationMs": 73
     },
     "https://developer.mozilla.org/en-US/docs/Web/Accessibility": {
       "available": 1,
@@ -110,8 +110,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627414,
-      "durationMs": 240
+      "checkedAt": 1797298435303,
+      "durationMs": 173
     },
     "https://docs.github.com/en/actions/about-github-actions/understanding-github-actions": {
       "available": 1,
@@ -120,8 +120,8 @@
       "redirectUrl": "https://docs.github.com/en/actions/get-started/understand-github-actions",
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627944,
-      "durationMs": 379
+      "checkedAt": 1797298435487,
+      "durationMs": 107
     },
     "https://en.wikipedia.org/wiki/Mojibake": {
       "available": 1,
@@ -130,8 +130,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627986,
-      "durationMs": 197
+      "checkedAt": 1797298435570,
+      "durationMs": 12
     },
     "https://flexboxfroggy.com/": {
       "available": 1,
@@ -140,8 +140,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628283,
-      "durationMs": 411
+      "checkedAt": 1797298435935,
+      "durationMs": 281
     },
     "https://github.com/PSA-Corporate-Learning-Branch": {
       "available": 1,
@@ -150,8 +150,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065629393,
-      "durationMs": 1021
+      "checkedAt": 1797298437651,
+      "durationMs": 1483
     },
     "https://github.com/PSA-Corporate-Learning-Branch/lsapp": {
       "available": 1,
@@ -160,8 +160,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628072,
-      "durationMs": 964
+      "checkedAt": 1797298435868,
+      "durationMs": 803
     },
     "https://github.com/PSA-Corporate-Learning-Branch/psaelmsync": {
       "available": 1,
@@ -170,8 +170,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065632733,
-      "durationMs": 855
+      "checkedAt": 1797298440162,
+      "durationMs": 400
     },
     "https://github.com/bcgov": {
       "available": 1,
@@ -180,8 +180,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065630340,
-      "durationMs": 646
+      "checkedAt": 1797298438401,
+      "durationMs": 450
     },
     "https://github.com/bcgov/moodle-nginx/tree/dev": {
       "available": 1,
@@ -190,8 +190,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065631579,
-      "durationMs": 938
+      "checkedAt": 1797298439462,
+      "durationMs": 762
     },
     "https://github.com/bcgov/platform-services-namespace-check": {
       "available": 1,
@@ -200,8 +200,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065633759,
-      "durationMs": 726
+      "checkedAt": 1797298441056,
+      "durationMs": 594
     },
     "https://github.com/bcgov/sso-keycloak": {
       "available": 1,
@@ -210,8 +210,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065634671,
-      "durationMs": 612
+      "checkedAt": 1797298441772,
+      "durationMs": 416
     },
     "https://hackernoon.com/a-beginners-guide-to-html-css-and-javascript": {
       "available": 1,
@@ -220,8 +220,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628576,
-      "durationMs": 412
+      "checkedAt": 1797298436355,
+      "durationMs": 420
     },
     "https://htmx.org/": {
       "available": 1,
@@ -230,8 +230,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628326,
-      "durationMs": 340
+      "checkedAt": 1797298436135,
+      "durationMs": 357
     },
     "https://learning.gov.bc.ca/psc/CHIPSPLM/EMPLOYEE/ELM/c/NUI_FRAMEWORK.PT_LANDINGPAGE.GBL?": {
       "available": 0,
@@ -240,8 +240,8 @@
       "redirectUrl": null,
       "requiresAuth": 1,
       "checkError": null,
-      "checkedAt": 1796065628468,
-      "durationMs": 185
+      "checkedAt": 1797298436440,
+      "durationMs": 479
     },
     "https://linuxiac.com/how-to-set-up-lemp-stack-with-docker-compose": {
       "available": 1,
@@ -250,8 +250,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627789,
-      "durationMs": 249
+      "checkedAt": 1797298435441,
+      "durationMs": 98
     },
     "https://moodle-950003-dev.apps.silver.devops.gov.bc.ca/": {
       "available": 1,
@@ -260,8 +260,8 @@
       "redirectUrl": "https://moodle-950003-dev.apps.silver.devops.gov.bc.ca/login/index.php",
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627872,
-      "durationMs": 703
+      "checkedAt": 1797298435961,
+      "durationMs": 836
     },
     "https://nginx.org/": {
       "available": 1,
@@ -270,8 +270,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628067,
-      "durationMs": 321
+      "checkedAt": 1797298435558,
+      "durationMs": 117
     },
     "https://postgrest.org/en/stable/tutorials/tut0.html": {
       "available": 0,
@@ -280,8 +280,8 @@
       "redirectUrl": "https://docs.postgrest.org/en/stable/tutorials/tut0.html",
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065630327,
-      "durationMs": 506
+      "checkedAt": 1797298438063,
+      "durationMs": 379
     },
     "https://protobuf.dev/overview": {
       "available": 1,
@@ -290,8 +290,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628164,
-      "durationMs": 301
+      "checkedAt": 1797298435778,
+      "durationMs": 162
     },
     "https://proton.me/blog/anonymity-vs-privacy": {
       "available": 1,
@@ -300,8 +300,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627861,
-      "durationMs": 390
+      "checkedAt": 1797298435654,
+      "durationMs": 385
     },
     "https://registry.developer.gov.bc.ca/login": {
       "available": 1,
@@ -310,8 +310,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627565,
-      "durationMs": 392
+      "checkedAt": 1797298435682,
+      "durationMs": 553
     },
     "https://sierra-app.virl.bc.ca/iii/cas/login?service=https://sierra-app.virl.bc.ca:443/patroninfo~S45/1366561/topIIITICKET&scope=45": {
       "available": 1,
@@ -320,8 +320,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065629137,
-      "durationMs": 425
+      "checkedAt": 1797298437205,
+      "durationMs": 652
     },
     "https://systemfontstack.com/": {
       "available": 1,
@@ -330,8 +330,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628495,
-      "durationMs": 428
+      "checkedAt": 1797298436408,
+      "durationMs": 490
     },
     "https://thenewstack.io/linux-an-introduction-to-user-management": {
       "available": 1,
@@ -340,8 +340,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628877,
-      "durationMs": 382
+      "checkedAt": 1797298436748,
+      "durationMs": 393
     },
     "https://thenounproject.com/?utm_campaign=22235953-Newsletter%20|%20Edit%20Mode%20|%20FY26&utm_medium=email&_hsenc=p2ANqtz-_gxJlhJjFSzpEC1jg8J6Y3fVmwnLM9nYHvl_Pn3G_k7t0N-Oyo0DFqy_OTDdEQrCf73-2zce-o3Ym1cO0hRPUGvRU8ow&_hsmi=386016512&utm_content=385942453&utm_source=hs_email": {
       "available": 1,
@@ -350,8 +350,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627471,
-      "durationMs": 301
+      "checkedAt": 1797298435380,
+      "durationMs": 254
     },
     "https://theworld.com/~reinhold/diceware.html": {
       "available": 1,
@@ -360,8 +360,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627759,
-      "durationMs": 583
+      "checkedAt": 1797298435375,
+      "durationMs": 243
     },
     "https://wakatime.com/": {
       "available": 1,
@@ -370,8 +370,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628862,
-      "durationMs": 394
+      "checkedAt": 1797298436858,
+      "durationMs": 508
     },
     "https://www.11ty.dev/docs/permalinks": {
       "available": 1,
@@ -380,8 +380,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628603,
-      "durationMs": 277
+      "checkedAt": 1797298436362,
+      "durationMs": 395
     },
     "https://www.a11yproject.com/": {
       "available": 1,
@@ -390,8 +390,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627559,
-      "durationMs": 384
+      "checkedAt": 1797298435269,
+      "durationMs": 138
     },
     "https://www.accessarmada.com/blog/i-need-an-accessible-hero": {
       "available": 1,
@@ -400,8 +400,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065633851,
-      "durationMs": 5022
+      "checkedAt": 1797298439277,
+      "durationMs": 2529
     },
     "https://www.archivematica.org/en": {
       "available": 1,
@@ -410,8 +410,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628679,
-      "durationMs": 314
+      "checkedAt": 1797298436553,
+      "durationMs": 418
     },
     "https://www.geeksforgeeks.org/websites-apps/hicks-law-in-ux": {
       "available": 1,
@@ -420,8 +420,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065629071,
-      "durationMs": 194
+      "checkedAt": 1797298437325,
+      "durationMs": 446
     },
     "https://www.mozilla.org/en-CA": {
       "available": 1,
@@ -430,8 +430,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065629272,
-      "durationMs": 593
+      "checkedAt": 1797298437242,
+      "durationMs": 802
     },
     "https://www.simplepie.org/wiki": {
       "available": 0,
@@ -440,8 +440,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628365,
-      "durationMs": 421
+      "checkedAt": 1797298436350,
+      "durationMs": 668
     },
     "https://www.w3.org/WAI/fundamentals/accessibility-intro": {
       "available": 1,
@@ -450,8 +450,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065627375,
-      "durationMs": 202
+      "checkedAt": 1797298435251,
+      "durationMs": 122
     },
     "https://www.youtube.com/channel/UCOe-8z68tgw9ioqVvYM4ddQ": {
       "available": 1,
@@ -460,8 +460,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065629380,
-      "durationMs": 344
+      "checkedAt": 1797298437046,
+      "durationMs": 372
     },
     "https://www.youtube.com/watch?v=-HNpim5x-IE": {
       "available": 1,
@@ -470,8 +470,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628736,
-      "durationMs": 875
+      "checkedAt": 1797298436373,
+      "durationMs": 803
     },
     "https://www.zotero.org/": {
       "available": 1,
@@ -480,8 +480,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628829,
-      "durationMs": 253
+      "checkedAt": 1797298436879,
+      "durationMs": 517
     },
     "https://www2.gov.bc.ca/gov/content/governments/services-for-government/policies-procedures/bc-visual-identity/download-marks": {
       "available": 1,
@@ -490,8 +490,8 @@
       "redirectUrl": null,
       "requiresAuth": 0,
       "checkError": null,
-      "checkedAt": 1796065628948,
-      "durationMs": 345
+      "checkedAt": 1797298437312,
+      "durationMs": 904
     }
   }
 }
